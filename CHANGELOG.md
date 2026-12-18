@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased] - 2026-03-13
 
+### Security
+- Bumped `vite` to 6.4.6 and `tailwindcss`/`@tailwindcss/vite` to 4.1.18 to clear the npm audit findings (vite dev-server advisories; vulnerable transitive `tar` via `@tailwindcss/oxide`).
+
 ### Added
 - **Complete Component Guidelines** - Created comprehensive documentation for all active components
   - `/guidelines/components/EditorialContent.md` - Editorial content pattern (450 lines)
